@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Анкета</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-light">
+
+  <section class="panel">
+    <div class="top-line">
+      <h1>Анкета</h1>
+      <button type="button" id="modeChanger">Темная тема</button>
+    </div>
+
+    <form id="profileForm">
+      <label>
+        Фамилия
+        <input type="text" id="surnameInput" required>
+      </label>
+
+      <label>
+        Имя
+        <input type="text" id="nameInput" required>
+      </label>
+
+      <label>
+        Электронная почта
+        <input type="email" id="emailInput" required>
+      </label>
+
+      <label>
+        Телефон
+        <input type="tel" id="phoneInput" required>
+      </label>
+
+      <button type="submit">Отправить</button>
+    </form>
+
+    <article id="infoPlace"></article>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
